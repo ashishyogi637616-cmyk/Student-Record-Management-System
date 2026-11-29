@@ -1,6 +1,4 @@
-# 🎓 Student Record Management System | C++
-
-A simple, menu-driven **Student Record Management System** developed using C++. This project uses **structures and binary file handling** to store, display, search, update, and delete student records permanently.
+# 🎓 Student Record Management System | 
 
 ## 📌 About the Project
 
